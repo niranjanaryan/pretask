@@ -1,0 +1,9 @@
+taichi
+torch
+pillow
+opencv-python-headless
+numpy
+polars
+pandas
+tqdm
+
